@@ -1,0 +1,21 @@
+{
+  "name": "@scope/lib",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./flat": {
+      "import": "./dist/flat/index.js",
+      "types": "./dist/flat/index.d.ts"
+    },
+    "./sub": {
+      "import": "./dist/sub/index.js",
+      "types": "./dist/sub/index.d.ts"
+    }
+  }
+}

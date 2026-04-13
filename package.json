@@ -1,0 +1,9 @@
+{
+  "name": "knip-repro-exports",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "devDependencies": {
+    "knip": "^6.4.1",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,1 @@
+export const flatA = 'flatA';
